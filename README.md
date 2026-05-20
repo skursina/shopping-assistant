@@ -42,7 +42,7 @@ shopping-assistant/
 ## Установка и запуск
 ### 1. Клонировать репозиторий
 ```bash
-git clone <URL_ВАШЕГО_РЕПОЗИТОРИЯ>
+git clone https://github.com/skursina/shopping-assistant
 cd shopping-assistant
 ```
 ### 2. Создать виртуальное окружение
